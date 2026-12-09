@@ -77,3 +77,6 @@ Debug/
 Release/
 *.user
 *.suo
+
+# macOS 调试符号目录
+*.dSYM/

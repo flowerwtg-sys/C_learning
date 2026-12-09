@@ -1,0 +1,14 @@
+# C语言编译产物
+*.o
+*.obj
+*.out
+*.exe
+*.elf
+*.dSYM/
+
+# macOS 系统缓存
+.DS_Store
+
+# 编辑器配置
+.vscode/
+
