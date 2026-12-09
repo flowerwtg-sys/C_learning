@@ -66,3 +66,14 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# macOS 系统文件
+.DS_Store
+
+# Visual Studio (Windows) 缓存与构建目录
+.vs/
+x64/
+Debug/
+Release/
+*.user
+*.suo
